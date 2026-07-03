@@ -1,0 +1,6 @@
+com/puce/entity/Libro.class
+com/puce/controller/LibroController.class
+com/puce/repository/LibroRepository.class
+com/puce/ApiLibreriaApplication.class
+com/puce/service/LibroService.class
+
